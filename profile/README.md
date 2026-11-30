@@ -28,9 +28,13 @@ players. No presale, no airdrop, no mint.
 | **Payday** | Every weekly payout list is public for 48 hours before anyone can claim. |
 | **Security** | Report privately via [contracts/security](https://github.com/PlayGrilled/contracts/security). No paid bounty; valid reports are fixed and credited. |
 
-### Launch
-**Sun Nov 29 2026, 6:00 pm PT** on Base. The token address exists only after that and is published on
-[grilledcheese.fun](https://www.grilledcheese.fun/about). Any "$GRILLED" before then, or any address not on the site, is fake.
+### Live on Base 🧀
+Since **Sun Nov 29 2026, 6:00 pm PT**. The only token:
+
+**`0x6e5117c8e05d79E87159e07f9e3b44F74B87d964`** ([Basescan](https://basescan.org/token/0x6e5117c8e05d79E87159e07f9e3b44F74B87d964))
+
+All contracts are verified; addresses in [contracts](https://github.com/PlayGrilled/contracts#readme). Always check against
+[grilledcheese.fun/about](https://www.grilledcheese.fun/about). First payday: Sun Dec 6.
 
 ### Community
 [X @PlayGrilled](https://x.com/PlayGrilled) · [Farcaster](https://farcaster.xyz/playgrilled) ·
