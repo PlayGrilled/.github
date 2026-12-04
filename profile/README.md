@@ -15,17 +15,20 @@ A free grilled-cheese arcade game on **Base**. Flip each sandwich at the perfect
 board. Ranked shifts mine **$GRILLED**: 85% of the 1B supply is locked in the game's Pantry contract and only released to
 players. No presale, no airdrop, no mint.
 
+🌍 Play in English, [Español](https://www.grilledcheese.fun/es), [Português](https://www.grilledcheese.fun/pt), [Tiếng Việt](https://www.grilledcheese.fun/vi) or [Bahasa Indonesia](https://www.grilledcheese.fun/id). Translated with AI, checked by native speakers: [how we did it](https://github.com/PlayGrilled/kitchen/blob/main/TRANSLATIONS.md).
+
 ### How it works
-1. **Play.** Arcade mode is free, no wallet needed. Sign in with a wallet (a free signature, no transaction) for ranked shifts.
+1. **Play.** Arcade mode is free, no wallet needed. For ranked shifts, sign in free with email, Google, X, Apple, Discord, Farcaster or a wallet (no transaction).
 2. **Earn tips.** Every ranked shift is replayed by the server and earns tips. 30 paid shifts per wallet per day.
-3. **Get paid weekly.** The week closes Sunday 6:00 pm PT, the payout list waits 48 hours in public, then you claim from the Pantry.
+3. **Get paid weekly.** The week closes Sunday 6:00 pm PT, the payout list waits 48 hours in public, then you claim in My kitchen (free once per payday: the game pays the network fee).
 
 ### Built in the open
 | | |
 |---|---|
-| [**contracts**](https://github.com/PlayGrilled/contracts) | Token, Pantry, vesting, the liquidity lock and the one-transaction launch. No owner withdraw, no mint, no upgrade. Three published audits. |
+| [**contracts**](https://github.com/PlayGrilled/contracts) | Token, Pantry, vesting, the liquidity lock and the one-transaction launch. No owner withdraw, no mint, no upgrade. Four published audits. |
 | [**kitchen**](https://github.com/PlayGrilled/kitchen) | Report a game bug, share an idea, ask a question ([Discussions](https://github.com/PlayGrilled/kitchen/discussions)). |
 | **Payday** | Every weekly payout list is public for 48 hours before anyone can claim. |
+| **Team wallets** | Never on the boards or in payouts, and listed publicly in the [Docs](https://www.grilledcheese.fun/docs#team). |
 | **Security** | Report privately via [contracts/security](https://github.com/PlayGrilled/contracts/security). No paid bounty; valid reports are fixed and credited. |
 
 ### Live on Base 🧀
