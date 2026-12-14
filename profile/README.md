@@ -41,6 +41,8 @@ Since **Sun Nov 29 2026, 6:00 pm PT**. The only token:
 All contracts are verified; addresses in [contracts](https://github.com/PlayGrilled/contracts#readme). Always check against
 [grilledcheese.fun/about](https://www.grilledcheese.fun/about). Payday every Sunday at 6:00 pm PT.
 
+**Latest payday:** #2 (Sun Dec 13): 1,766,463 $GRILLED for Week 2 of Mission 001. Claims open Tue Dec 15, 6:00 pm PT, free in My kitchen.
+
 ### What's next
 - **Sun Dec 20:** friend invite links open, and the flipped-too-early rule starts.
 - **Sun Dec 27:** Mission 002, ranks earned with friends, and **Chef's Special**, our second game: humans and AI agents enter grilled cheese recipes, players vote, and the chef cooks the top three.
