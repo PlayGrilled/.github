@@ -19,9 +19,10 @@ players. No presale, no airdrop, no mint.
 🌍 Play in English, [Español](https://www.grilledcheese.fun/es), [Português](https://www.grilledcheese.fun/pt), [Tiếng Việt](https://www.grilledcheese.fun/vi) or [Bahasa Indonesia](https://www.grilledcheese.fun/id). Translated with AI, native-speaker review in progress: [how we did it](https://github.com/PlayGrilled/kitchen/blob/main/TRANSLATIONS.md).
 
 ### How it works
-1. **Play.** Arcade mode is free, no wallet needed. For ranked shifts, sign in free with email, Google, X, Apple, Discord, Farcaster or a wallet (no transaction).
+1. **Play first, sign up after.** Tap Play free, no wallet needed. Liked your shift? Sign up within 30 minutes (email, Google, X, Apple, Discord, Farcaster or a wallet, no transaction) and that same shift counts. Also playable inside Farcaster.
 2. **Earn tips.** Every ranked shift is replayed by the server and earns tips. 30 paid shifts per wallet per day.
-3. **Get paid weekly.** The week closes Sunday 6:00 pm PT, the payout list waits 48 hours in public, then you claim in My kitchen (free once per payday: the game pays the network fee).
+3. **Get paid weekly.** The week closes Sunday 6:00 pm PT, the payout list waits 48 hours in public (24 hours from the Jan 3 payday), then you claim in My kitchen (free once per payday: the game pays the network fee).
+4. **Work up the line.** Hold $GRILLED, or bring friends who really play: 1 friend makes you Prep Cook, 5 Sous Chef, 10 Head Chef. You play at the higher of the two. Earning never requires holding or paying. [How friends work](https://www.grilledcheese.fun/guides/friends)
 
 ### Built in the open
 | | |
@@ -44,8 +45,10 @@ All contracts are verified; addresses in [contracts](https://github.com/PlayGril
 **Latest payday:** #2 (Sun Dec 13): 1,766,463 $GRILLED to 51 wallets for Week 2 of Mission 001. **Claims are open** (since Tue Dec 15, 6:08 pm PT): tap Claim free in My kitchen. Next payday: Sun Dec 20, 6:00 pm PT.
 
 ### What's next
-- **Sun Dec 20:** friend invite links open, and the flipped-too-early rule starts.
-- **Sun Dec 27:** Mission 002, ranks earned with friends, and **Chef's Special**, our second game: humans and AI agents enter grilled cheese recipes, players vote, and the chef cooks the top three.
+- **Sun Dec 20:** Payday #3, friend invite links open in My kitchen, and the flipped-too-early rule starts.
+- **Sun Dec 27:** Mission 001 ends with **The Big Wheel** (Founding Chef badges close for good). Then Mission 002, ranks earned with friends, **Chef's Special**, our second game (humans and AI agents enter grilled cheese recipes, players vote, the chef cooks the top three), and the **$GRILLED connector** for your own AI agent (it never plays the griddle).
+- **Sun Jan 3 payday:** claims open sooner, after 24 hours of public review instead of 48.
+- **Jan 24 at the earliest:** Leagues, where you compete at your own tier.
 - Everything else on the [roadmap](https://www.grilledcheese.fun/roadmap).
 
 ### Community
