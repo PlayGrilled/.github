@@ -16,7 +16,7 @@ A free grilled-cheese arcade game on **Base**. Flip each sandwich at the perfect
 board. Ranked shifts mine **$GRILLED**: 85% of the 1B supply is locked in the game's Pantry contract and only released to
 players. No presale, no airdrop, no mint.
 
-🌍 Play in English, [Español](https://www.grilledcheese.fun/es), [Português](https://www.grilledcheese.fun/pt), [Tiếng Việt](https://www.grilledcheese.fun/vi) or [Bahasa Indonesia](https://www.grilledcheese.fun/id). Translated with AI, checked by native speakers: [how we did it](https://github.com/PlayGrilled/kitchen/blob/main/TRANSLATIONS.md).
+🌍 Play in English, [Español](https://www.grilledcheese.fun/es), [Português](https://www.grilledcheese.fun/pt), [Tiếng Việt](https://www.grilledcheese.fun/vi) or [Bahasa Indonesia](https://www.grilledcheese.fun/id). Translated with AI, native-speaker review in progress: [how we did it](https://github.com/PlayGrilled/kitchen/blob/main/TRANSLATIONS.md).
 
 ### How it works
 1. **Play.** Arcade mode is free, no wallet needed. For ranked shifts, sign in free with email, Google, X, Apple, Discord, Farcaster or a wallet (no transaction).
@@ -41,7 +41,7 @@ Since **Sun Nov 29 2026, 6:00 pm PT**. The only token:
 All contracts are verified; addresses in [contracts](https://github.com/PlayGrilled/contracts#readme). Always check against
 [grilledcheese.fun/about](https://www.grilledcheese.fun/about). Payday every Sunday at 6:00 pm PT.
 
-**Latest payday:** #2 (Sun Dec 13): 1,766,463 $GRILLED for Week 2 of Mission 001. Claims open Tue Dec 15, 6:00 pm PT, free in My kitchen.
+**Latest payday:** #2 (Sun Dec 13): 1,766,463 $GRILLED to 51 wallets for Week 2 of Mission 001. **Claims are open** (since Tue Dec 15, 6:08 pm PT): tap Claim free in My kitchen. Next payday: Sun Dec 20, 6:00 pm PT.
 
 ### What's next
 - **Sun Dec 20:** friend invite links open, and the flipped-too-early rule starts.
