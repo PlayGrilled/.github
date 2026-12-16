@@ -23,6 +23,7 @@ players. No presale, no airdrop, no mint.
 2. **Earn tips.** Every ranked shift is replayed by the server and earns tips. 30 paid shifts per wallet per day.
 3. **Get paid weekly.** The week closes Sunday 6:00 pm PT, the payout list waits 48 hours in public (24 hours from the Jan 3 payday), then you claim in My kitchen (free once per payday: the game pays the network fee).
 4. **Work up the line.** Hold $GRILLED, or bring friends who really play: 1 friend makes you Prep Cook, 5 Sous Chef, 10 Head Chef. You play at the higher of the two. Earning never requires holding or paying. [How friends work](https://www.grilledcheese.fun/guides/friends)
+5. **Spend it in the Pantry Shop.** Claim a chef name like ChefMelty and pick a flag, shown on every board instead of 0x…. Paid in $GRILLED, which is used up (sent to 0x…dEaD). Looks only, and no ETH needed. [How it works](https://www.grilledcheese.fun/guides/pantry-shop)
 
 ### Built in the open
 | | |
@@ -45,6 +46,7 @@ All contracts are verified; addresses in [contracts](https://github.com/PlayGril
 **Latest payday:** #2 (Sun Dec 13): 1,766,463 $GRILLED to 51 wallets for Week 2 of Mission 001. **Claims are open** (since Tue Dec 15, 6:08 pm PT): tap Claim free in My kitchen. Next payday: Sun Dec 20, 6:00 pm PT.
 
 ### What's next
+- **New, Dec 16: the Pantry Shop** is open in My kitchen. Next up: skins (aprons on the griddle, breads, griddles) and kitchen themes.
 - **Sun Dec 20:** Payday #3, friend invite links open in My kitchen, and the flipped-too-early rule starts.
 - **Sun Dec 27:** Mission 001 ends with **The Big Wheel** (Founding Chef badges close for good). Then Mission 002, ranks earned with friends, **Chef's Special**, our second game (humans and AI agents enter grilled cheese recipes, players vote, the chef cooks the top three), and the **$GRILLED connector** for your own AI agent (it never plays the griddle).
 - **Sun Jan 3 payday:** claims open sooner, after 24 hours of public review instead of 48.
