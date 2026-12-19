@@ -23,7 +23,7 @@ players. No presale, no airdrop, no mint.
 2. **Earn tips.** Every ranked shift is replayed by the server and earns tips. 30 paid shifts per wallet per day.
 3. **Get paid weekly.** The week closes Sunday 6:00 pm PT, the payout list waits 48 hours in public (24 hours from the Jan 3 payday), then you claim in My kitchen (free once per payday: the game pays the network fee).
 4. **Work up the line.** Hold $GRILLED ([get some](https://www.grilledcheese.fun/token#buy) in the Buy box or the Base app), or bring friends who really play: 1 friend makes you Prep Cook, 5 Sous Chef, 10 Head Chef. You play at the higher of the two. Earning never requires holding or paying. [How friends work](https://www.grilledcheese.fun/guides/friends)
-5. **Spend it in the Pantry Shop.** Claim a chef name like ChefMelty, pick a flag, or dress your griddle in a skin (the first one: the Ugly Sweater). Names and flags show on every board instead of 0x…. Paid in $GRILLED, which is used up (sent to 0x…dEaD, every burn on the [Burns](https://www.grilledcheese.fun/burns) page). Looks only, and no ETH needed. [How it works](https://www.grilledcheese.fun/guides/pantry-shop)
+5. **Spend it in the Pantry Shop.** Order real merch (a hoodie, T-shirts, socks, an apron, a cap, a mug, stickers) with shipping included, claim a chef name like ChefMelty, pick a flag, or dress your griddle in a skin (the first one: the Ugly Sweater). Names and flags show on every board instead of 0x…. Paid in $GRILLED, which is used up (sent to 0x…dEaD, every burn on the [Burns](https://www.grilledcheese.fun/burns) page). For merch, nothing is burned until your order is approved. Nothing in the shop changes scores or payouts, and no ETH is needed. [How it works](https://www.grilledcheese.fun/guides/pantry-shop)
 
 ### Built in the open
 | | |
@@ -47,9 +47,10 @@ All contracts are verified; addresses in [contracts](https://github.com/PlayGril
 
 ### What's next
 - **Today, Fri Dec 18: National Ugly Sweater Day 🧶** The Ugly Sweater skin is free to claim until Sat Dec 19, 6:00 am PT, and yours to keep. [Pantry Shop](https://www.grilledcheese.fun/shop)
-- **New this week:** the first skin (the Ugly Sweater), shift reminders and Add to Home Screen, a [Burns](https://www.grilledcheese.fun/burns) page, and a Buy box on the [token page](https://www.grilledcheese.fun/token#buy). Next in the shop: more skins (aprons, breads, griddles) and kitchen themes.
+- **New today: real merch in the [Pantry Shop](https://www.grilledcheese.fun/shop) 👕** Your chef name on the back, your flag on the sleeve. Paid in $GRILLED, 10 of each item and 25 sticker sets.
+- **Also new this week:** the first skin (the Ugly Sweater), shift reminders and Add to Home Screen, a [Burns](https://www.grilledcheese.fun/burns) page, and a Buy box on the [token page](https://www.grilledcheese.fun/token#buy). Next in the shop: more skins (aprons, breads, griddles) and kitchen themes.
 - **Sun Dec 20:** Payday #3, friend invite links open in My kitchen, the flipped-too-early rule starts, and **Mission 001's final week** begins: 5 ranked shifts that week earn a free flag, 15 a free chef name. [Details](https://github.com/orgs/PlayGrilled/discussions/5)
-- **Sun Dec 27:** Mission 001 ends with **The Big Wheel** (Founding Chef badges close for good). Then Mission 002, ranks earned with friends, **Chef's Special**, our second game (humans and AI agents enter grilled cheese recipes, players vote, the chef cooks the top three), and the **$GRILLED connector** for your own AI agent (it never plays the griddle).
+- **Sun Dec 27:** Mission 001 ends with **The Big Wheel** (Founding Chef badges close for good). Then Mission 002, ranks earned with friends, linked wallets paid as one player ([how it works](https://www.grilledcheese.fun/guides/fair-play)), **Chef's Special**, our second game (humans and AI agents enter grilled cheese recipes, players vote, the chef cooks the top three), and the **$GRILLED connector** for your own AI agent (it never plays the griddle).
 - **Sun Jan 3 payday:** claims open sooner, after 24 hours of public review instead of 48.
 - **Jan 24 at the earliest:** Leagues, where you compete at your own tier.
 - Everything else on the [roadmap](https://www.grilledcheese.fun/roadmap).
